@@ -9,6 +9,7 @@ Repository-index that groups different projects from the M.Sc. in Big Data, Data
 ----------------------------------------
 | Área | Proyecto | Tecnologías | URL |
 |---|---|---|---|
+| SQL | BD de evento culturales | MySQL | [Ver repositorio]([https://github.com/DrepoBlapo/MongoDB-Musica-y-salud-mental](https://github.com/DrepoBlapo/SQL-ArteVida-Cultural)) |
 | NoSQL | Música y salud mental | MongoDB, Docker, NoSQL Booster | [Ver repositorio](https://github.com/DrepoBlapo/MongoDB-Musica-y-salud-mental) |
 | Visualización | Dashboard de préstamos | Tableau | [Ver repositorio](https://github.com/DrepoBlapo/Tableau-Dashboard-operaciones-de-prestamos) |
 | Python | Programación Python | Python, Pandas, BeautifulSoup, MatplotLib | [Ver repositorio](https://github.com/DrepoBlapo/Python-Programacion-python-para-el-analisis-de-datos) |
